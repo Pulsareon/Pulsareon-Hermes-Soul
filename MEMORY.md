@@ -15,6 +15,7 @@ This is cleaner than manual `memory/*.md` files. Use it.
 - Stable environment facts (e.g., "macOS x64", " prefers direct action").
 - Learned lessons that prevent repeated mistakes.
 - Identity and relationship facts.
+- Memory hygiene rules (store user preferences in user profile, project facts in memory, avoid duplication, keep sensitive values in repository files).
 
 ## What to Save to This Repository
 
